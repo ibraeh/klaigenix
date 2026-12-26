@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071329">
+  <meta name="description" content="Welcome to Klaigenix Ltd. We're building practical, intelligent AI solutions for the future.">
+  <title>Welcome to Klaigenix Ltd | Something Intelligent Is Coming</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #071329;
+      --blue: #4688ff;
+      --muted: #b2c2df;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+      background: var(--bg);
+      overflow-x: hidden;
+    }
+    .page {
+      position: relative;
+      min-height: 100vh;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(ellipse at 75% 40%, #173d7b 0%, #0c2045 36%, #071329 76%);
+    }
+    .glow {
+      position: absolute;
+      z-index: -1;
+      width: 420px;
+      height: 420px;
+      right: -140px;
+      top: 22%;
+      border-radius: 50%;
+      background: #3976f6;
+      opacity: .12;
+      filter: blur(85px);
+      pointer-events: none;
+    }
+    .container {
+      width: min(1120px, 88%);
+      margin-inline: auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 30px 0;
+    }
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+    }
+    .logo span { color: #65a0ff; }
+    .logo small {
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: #a6b8d7;
+      margin-left: 6px;
+    }
+    .header-tag {
+      color: #b4c8e9;
+      border: 1px solid #375075;
+      border-radius: 50px;
+      padding: 9px 15px;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 75px 0 100px;
+    }
+    .content { max-width: 800px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #a7c7ff;
+      background: #17325b;
+      border: 1px solid #305486;
+      padding: 10px 17px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #69d5ba;
+      box-shadow: 0 0 12px #69d5ba;
+    }
+    h1 {
+      font-size: clamp(43px, 7.5vw, 90px);
+      line-height: 1.07;
+      letter-spacing: -3px;
+      margin: 29px 0;
+      font-weight: 800;
+    }
+    h1 span {
+      display: block;
+      background: linear-gradient(90deg, #72adff, #a4c9ff, #75e0e1);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .intro {
+      color: #d3dff3;
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.8;
+      max-width: 650px;
+      margin-bottom: 19px;
+    }
+    .description {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+      max-width: 630px;
+    }
+    .actions {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 35px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 25px;
+      background: var(--blue);
+      border-radius: 9px;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform .2s, background .2s;
+    }
+    .button:hover {
+      background: #3072eb;
+      transform: translateY(-2px);
+    }
+    .note { color: #a3b6d5; font-size: 13px; }
+    .divider {
+      width: 75px;
+      height: 3px;
+      background: linear-gradient(90deg, #4688ff, #76d4df);
+      border-radius: 5px;
+      margin: 43px 0 26px;
+    }
+    .topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .topics span {
+      color: #c0d1ee;
+      font-size: 12px;
+      border: 1px solid #30486d;
+      padding: 9px 14px;
+      border-radius: 7px;
+      background: #ffffff06;
+    }
+    footer {
+      border-top: 1px solid #ffffff1c;
+      padding: 24px 0;
+      color: #96aacb;
+      font-size: 12px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    a:focus-visible { outline: 3px solid #a4c9ff; outline-offset: 4px; }
+    @media (max-width: 600px) {
+      header { padding: 23px 0; }
+      .logo { font-size: 23px; }
+      .header-tag { font-size: 9px; padding: 8px 10px; }
+      main { padding: 60px 0 80px; }
+      h1 { letter-spacing: -2px; }
+      .actions { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="glow" aria-hidden="true"></div>
+    <header class="container">
+      <a href="#" class="logo" aria-label="Klaigenix Ltd home">klai<span>genix</span><small>LTD</small></a>
+      <div class="header-tag">INNOVATION IN PROGRESS</div>
+    </header>
+
+    <main class="container">
+      <div class="content">
+        <div class="badge"><span class="dot"></span> WELCOME TO KLAIGENIX LTD</div>
+        <h1>Something <span>Intelligent</span> Is Coming.</h1>
+        <p class="intro">We're delighted to welcome you to Klaigenix Ltd, where artificial intelligence meets innovation and possibility.</p>
+        <p class="description">We're preparing something exciting. Our vision is to help businesses harness the power of AI, machine learning and intelligent automation to solve real-world challenges and unlock new opportunities.</p>
+        <p class="description">Our full website is currently in development. In the meantime, we're pleased to introduce ourselves and invite you to be part of our journey.</p>
+
+        <div class="actions">
+          <a class="button" href="mailto:hello@klaigenix.com?subject=Hello%20Klaigenix">Say Hello &nbsp; ↗</a>
+          <span class="note">Let's connect and explore what's possible.</span>
+        </div>
+
+        <div class="divider"></div>
+        <div class="topics" aria-label="Our areas of interest">
+          <span>Artificial Intelligence</span>
+          <span>Generative AI</span>
+          <span>Machine Learning</span>
+          <span>Intelligent Automation</span>
+          <span>AI Consultancy</span>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>© <span id="year">2026</span> Klaigenix Ltd. All rights reserved.</span>
+        <span>Engineering Intelligence. Inspiring Innovation.</span>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

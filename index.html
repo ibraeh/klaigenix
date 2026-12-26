@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Klaigenix Ltd provides AI consultancy, generative AI, machine learning and intelligent automation solutions for businesses.">
+  <title>Klaigenix Ltd | AI Consultancy & Intelligent Solutions</title>
+
+  <style>
+    :root {
+      --navy: #0b1833;
+      --navy-light: #142d5b;
+      --blue: #3976f6;
+      --text: #14223d;
+      --muted: #65718a;
+      --background: #f4f7fc;
+      --border: #e6ebf4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: white;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #81aaff;
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    header {
+      background: white;
+      padding: 20px 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: var(--navy);
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .logo small {
+      font-size: 10px;
+      letter-spacing: 1px;
+      margin-left: 5px;
+      color: #7d8aa4;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #273855;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--blue);
+    }
+
+    /* Buttons */
+
+    .btn {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #245ed5;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #8ca4d1;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Hero */
+
+    .hero {
+      background: linear-gradient(
+        125deg,
+        #0b1833,
+        #142d5b 75%,
+        #244c92
+      );
+      color: white;
+      padding: 110px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      right: -70px;
+      top: 60px;
+      box-shadow:
+        0 0 0 50px rgba(255, 255, 255, 0.025),
+        0 0 0 100px rgba(255, 255, 255, 0.02);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      color: #8eb6ff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      max-width: 650px;
+      margin: 20px 0;
+    }
+
+    .hero h1 span {
+      color: #76a6ff;
+    }
+
+    .hero p {
+      max-width: 520px;
+      color: #c3d0e8;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    /* General sections */
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-tag {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: clamp(27px, 3vw, 38px);
+      line-height: 1.25;
+      letter-spacing: -1px;
+      margin: 12px 0 18px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 16px;
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px 25px;
+      transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(20, 34, 61, 0.08);
+    }
+
+    .service-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      background: #eaf1ff;
+      color: var(--blue);
+      border-radius: 12px;
+      font-size: 24px;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-size: 19px;
+      margin: 0 0 12px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* About */
+
+    .about {
+      background: var(--background);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-feature {
+      background: #10244b;
+      color: white;
+      padding: 35px;
+      border-radius: 16px;
+    }
+
+    .about-feature h3 {
+      font-size: 22px;
+      margin-top: 0;
+    }
+
+    .about-feature ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .about-feature li {
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .about-feature li:last-child {
+      border-bottom: none;
+    }
+
+    .about-feature li::before {
+      content: "✓";
+      color: #8eb6ff;
+      margin-right: 12px;
+      font-weight: bold;
+    }
+
+    /* Contact */
+
+    .contact {
+      background: #0e2043;
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      max-width: 700px;
+      margin: 15px auto;
+    }
+
+    .contact p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #c4d0e5;
+      font-size: 16px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #08162e;
+      color: #a7b7d0;
+      padding: 28px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    /* Responsive design */
+
+    @media (max-width: 900px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+    <div class="container navbar">
+
+      <a href="#home" class="logo" aria-label="Klaigenix Ltd home">
+        KLAI<span>GENIX</span><small>LTD</small>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+
+    <div class="hero" id="home">
+      <div class="container">
+
+        <div class="eyebrow">
+          AI Consulting & Automation Solutions
+        </div>
+
+        <h1>
+          Intelligence that drives
+          <span>innovation.</span>
+        </h1>
+
+        <p>
+          Helping businesses unlock the power of artificial
+          intelligence through smart, scalable and practical
+          technology solutions.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#contact" class="btn">
+            Let's Work Together →
+          </a>
+
+          <a href="#services" class="btn btn-outline">
+            Explore Services
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Services -->
+
+    <section id="services">
+      <div class="container">
+
+        <div class="section-tag">What We Do</div>
+
+        <h2>AI solutions for real business challenges.</h2>
+
+        <p class="section-intro">
+          From strategy to implementation, we help organisations
+          turn emerging technologies into meaningful business value.
+        </p>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">✦</div>
+            <h3>AI Consultancy</h3>
+            <p>
+              Practical AI strategies, solution design and guidance
+              to identify valuable opportunities for your business.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">◈</div>
+            <h3>Generative AI & LLMs</h3>
+            <p>
+              Custom AI assistants, knowledge retrieval systems
+              and intelligent applications built around your needs.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">▥</div>
+            <h3>Machine Learning</h3>
+            <p>
+              Predictive models and data-driven systems that turn
+              information into actionable insights.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">⚙</div>
+            <h3>Intelligent Automation</h3>
+            <p>
+              Streamline repetitive workflows and enhance
+              productivity with AI-powered automation.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">☁</div>
+            <h3>Cloud AI Solutions</h3>
+            <p>
+              Design and deploy scalable AI applications using
+              modern cloud infrastructure.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">◇</div>
+            <h3>Custom AI Development</h3>
+            <p>
+              Tailored AI applications that address your
+              organisation's unique challenges.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+
+        <div>
+
+          <div class="section-tag">About Klaigenix</div>
+
+          <h2>
+            Making AI practical, accessible and impactful.
+          </h2>
+
+          <p class="section-intro">
+            At Klaigenix, our vision is to bridge the gap
+            between powerful AI technologies and everyday
+            business needs.
+          </p>
+
+          <p class="section-intro">
+            We focus on thoughtful engineering, clear
+            communication and solutions designed to
+            deliver measurable value.
+          </p>
+
+        </div>
+
+        <div class="about-feature">
+
+          <h3>Our Approach</h3>
+
+          <ul>
+            <li>Understand your business goals</li>
+            <li>Design the right AI solution</li>
+            <li>Build with scalability in mind</li>
+            <li>Support continuous improvement</li>
+          </ul>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+      <div class="container">
+
+        <div class="section-tag" style="color:#8eb6ff;">
+          Let's Connect
+        </div>
+
+        <h2>
+          Ready to explore what's possible with AI?
+        </h2>
+
+        <p>
+          Tell us about your ideas, challenges or business goals.
+          Let's explore how intelligent technology can help.
+        </p>
+
+        <!-- Replace the placeholder email before publishing -->
+
+        <a
+          href="mailto:klaigenix@gmail.com?subject=Enquiry%20for%20Klaigenix%20Ltd"
+          class="btn"
+        >
+          Get in Touch →
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+
+  <footer>
+    <div class="container footer-content">
+
+      <span>
+        &copy; <span id="year">2026</span>
+        Klaigenix Ltd. All rights reserved.
+      </span>
+
+      <span>
+        AI • Innovation • Engineering
+      </span>
+
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
